@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "gateway": "192.168.0.254",
+    "dns": "8.8.8.8",
+    "internetTarget": "1.1.1.1",
+    "intervalSeconds": 15
+  },
+  "devices": [
+    {
+      "id": 1,
+      "name": "Core Gateway",
+      "ip": "192.168.0.254",
+      "type": "Gateway",
+      "location": "Server Room",
+      "notes": "Default gateway"
+    },
+    {
+      "id": 2,
+      "name": "Sample Workstation",
+      "ip": "192.168.0.10",
+      "type": "Workstation",
+      "location": "IT Office",
+      "notes": "Replace with a real device"
+    }
+  ],
+  "incidents": [],
+  "outcomes": [],
+  "nextDeviceId": 3,
+  "nextIncidentId": 1,
+  "nextOutcomeId": 1
+}

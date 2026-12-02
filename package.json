@@ -1,0 +1,9 @@
+{
+  "name": "netwatch-ai-noc",
+  "version": "1.0.0",
+  "description": "JavaScript-based AI-assisted real-time network monitoring and diagnostics dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
